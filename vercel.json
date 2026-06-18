@@ -1,8 +1,7 @@
 {
-  "buildCommand": "cd groceria-wa && npm install && npm run build",
+  "buildCommand": "npm run build",
   "outputDirectory": "groceria-wa/dist",
-  "installCommand": "echo skip",
-  "framework": null,
+  "framework": "vite",
   "rewrites": [
     { "source": "/(.*)", "destination": "/index.html" }
   ]

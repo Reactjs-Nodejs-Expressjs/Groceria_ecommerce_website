@@ -1,6 +1,13 @@
 {
   "name": "grocery-ecommerce-root",
   "private": true,
+  "workspaces": [
+    "groceria-wa"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace=groceria-wa",
+    "vercel-build": "npm run build --workspace=groceria-wa"
+  },
   "engines": {
     "node": "22.x"
   }
